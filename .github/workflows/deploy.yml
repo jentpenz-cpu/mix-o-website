@@ -30,7 +30,7 @@ jobs:
         run: npx pnpm@10 install --no-frozen-lockfile
 
       - name: Build
-        run: npx pnpm@10 exec vite build --base=/mix-o-website/
+        run: npx pnpm@10 exec vite build --base=/
         env:
           NODE_ENV: production
 
