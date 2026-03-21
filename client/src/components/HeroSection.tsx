@@ -8,7 +8,6 @@
  * - Body text with two CTAs: Order a Round (primary) + Pour with Us (secondary)
  */
 
-import React from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { translations } from "@/lib/translations";
 
@@ -41,22 +40,24 @@ export default function HeroSection({ onOrderClick, onPourClick }: HeroSectionPr
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a
-            href="mailto:jen@mix-o.com"
-            className="px-8 py-3 font-outfit font-light transition-opacity hover:opacity-80 inline-block"
-            style={{ backgroundColor: 'var(--copper)', color: 'var(--warm-white)' }}
+          <button
+            onClick={onOrderClick}
+            className="px-8 py-3 font-outfit font-light transition-colors"
+            style={{ backgroundColor: 'var(--copper)', color: 'var(--warm-white)', cursor: 'pointer' }}
+            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = 'var(--copper-mid)')}
+            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'var(--copper)')}
           >
             {t.hero.orderARound}
-          </a>
-          <a
-            href="mailto:jen@mix-o.com"
-            className="border px-8 py-3 font-outfit font-light transition-colors inline-block"
-            style={{ borderColor: 'var(--warm-white)', color: 'var(--warm-white)' }}
-            onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => (e.currentTarget.style.backgroundColor = 'rgba(250, 248, 244, 0.1)')}
-            onMouseLeave={(e: React.MouseEvent<HTMLAnchorElement>) => (e.currentTarget.style.backgroundColor = 'transparent')}
+          </button>
+          <button
+            onClick={onPourClick}
+            className="border px-8 py-3 font-outfit font-light transition-colors"
+            style={{ borderColor: 'var(--warm-white)', color: 'var(--warm-white)', cursor: 'pointer' }}
+            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = 'rgba(250, 248, 244, 0.1)')}
+            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'transparent')}
           >
             {t.hero.pourWithUs}
-          </a>
+          </button>
         </div>
       </div>
     </section>
