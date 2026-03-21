@@ -5,18 +5,22 @@
   <script>
     // GitHub Pages SPA: restore path from query string
     (function(){
-      var ss = window.sessionStorage;
-      var redirect = ss.redirect;
-      delete ss.redirect;
-      if (redirect && redirect !== window.location.href) {
-        window.history.replaceState(null, null, redirect);
-      }
-      // Also handle ?p= parameter
       var search = window.location.search;
-      if (search && search.indexOf('?p=') === 0) {
-        var path = decodeURIComponent(search.slice(3).split('&q=')[0]);
-        var query = search.indexOf('&q=') > -1 ? '?' + decodeURIComponent(search.split('&q=')[1]) : '';
-        window.history.replaceState(null, null, '/' + path + query + window.location.hash);
+      if (search && search.indexOf("?p=") === 0) {
+        var parts = search.slice(3).split("&q=");
+        var path = decodeURIComponent(parts[0]);
+        var query = parts[1] ? "?" + decodeURIComponent(parts[1]) : "";
+        var newUrl = "/" + path + query + window.location.hash;
+        window.history.replaceState(null, null, newUrl);
+        window.dispatchEvent(new PopStateEvent("popstate", { state: null }));
+      } else {
+        var ss = window.sessionStorage;
+        var redirect = ss.redirect;
+        delete ss.redirect;
+        if (redirect && redirect !== window.location.href) {
+          window.history.replaceState(null, null, redirect);
+          window.dispatchEvent(new PopStateEvent("popstate", { state: null }));
+        }
       }
     })();
   </script>
