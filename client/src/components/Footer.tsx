@@ -37,17 +37,20 @@ export default function Footer({ onOrderClick }: FooterProps) {
           {language === "en" ? "Strategy by design, not by default." : "策略由設計驅動，而非默認。"}
         </p>
 
-        {/* CTA */}
-            <a
-              href="mailto:jen@mix-o.com"
-              className="inline-block px-8 py-4 font-dm-sans font-light text-base transition-opacity hover:opacity-80"
+        {/* CTA Button */}
+            <button
+              onClick={onOrderClick}
+              className="px-8 py-4 font-dm-sans font-light text-base transition-all"
               style={{
                 backgroundColor: 'var(--copper)',
                 color: 'var(--warm-white)',
+                border: 'none',
               }}
+              onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = 'var(--copper-mid)')}
+              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'var(--copper)')}
             >
-              jen@mix-o.com
-            </a>
+              {t.footer.orderARound}
+            </button>
 
         {/* Contact Info */}
         <div className="border-t pt-8" style={{ borderColor: 'rgba(250, 248, 244, 0.2)' }}>
