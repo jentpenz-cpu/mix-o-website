@@ -27,15 +27,13 @@ jobs:
           node-version: 22
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-        with:
-          version: 10
+        run: npm install -g pnpm@10
 
       - name: Install dependencies
-        run: pnpm install
+        run: pnpm install --no-frozen-lockfile
 
       - name: Build
-        run: pnpm vite build --base=/
+        run: pnpm exec vite build --base=/
         env:
           NODE_ENV: production
 
