@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Mix-O</title>
+  <script>
+    // GitHub Pages SPA redirect hack
+    // Store the path and redirect to root
+    var l = window.location;
+    var path = l.pathname.slice(1); // remove leading /
+    l.replace(
+      l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') + '/' +
+      '?p=' + encodeURIComponent(path) +
+      (l.search ? '&q=' + encodeURIComponent(l.search.slice(1)) : '') +
+      l.hash
+    );
+  </script>
+</head>
+<body>Redirecting...</body>
+</html>
