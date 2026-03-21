@@ -1,0 +1,287 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/**
+ * Mix-O Design System
+ * 
+ * Design Philosophy: Artisanal Warmth
+ * - Warm, precise, confident tone
+ * - Like a bartender who really knows what they're doing
+ * - Generous whitespace, thin copper accents, flat corners
+ * - Typography: Outfit (headlines, extralight) + DM Sans (body, light)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  /* Mix-O Color Palette */
+  --ink: #1a1714;
+  --warm-white: #faf8f4;
+  --sand: #f0ebe0;
+  --parchment: #e2d9c8;
+  --copper: #b8722e;
+  --copper-mid: #c8854a;
+  --grey: #8c8278;
+  --grey-light: #c0b8ac;
+
+  /* Primary accent is copper */
+  --primary: var(--copper);
+  --primary-foreground: var(--warm-white);
+  --sidebar-primary: var(--copper);
+  --sidebar-primary-foreground: var(--warm-white);
+  --chart-1: var(--copper);
+  --chart-2: var(--copper-mid);
+  --chart-3: var(--copper);
+  --chart-4: var(--copper);
+  --chart-5: var(--copper);
+
+  /* No border radius - flat corners */
+  --radius: 0;
+
+  /* Light theme - warm white background */
+  --background: var(--warm-white);
+  --foreground: var(--ink);
+  --card: var(--sand);
+  --card-foreground: var(--ink);
+  --popover: var(--warm-white);
+  --popover-foreground: var(--ink);
+  --secondary: var(--sand);
+  --secondary-foreground: var(--ink);
+  --muted: var(--parchment);
+  --muted-foreground: var(--grey);
+  --accent: var(--copper);
+  --accent-foreground: var(--warm-white);
+  --destructive: #dc2626;
+  --destructive-foreground: var(--warm-white);
+  --border: var(--parchment);
+  --input: var(--warm-white);
+  --ring: var(--copper);
+  --sidebar: var(--warm-white);
+  --sidebar-foreground: var(--ink);
+  --sidebar-accent: var(--copper);
+  --sidebar-accent-foreground: var(--warm-white);
+  --sidebar-border: var(--parchment);
+  --sidebar-ring: var(--copper);
+}
+
+.dark {
+  --primary: var(--copper);
+  --primary-foreground: var(--warm-white);
+  --sidebar-primary: var(--copper-mid);
+  --sidebar-primary-foreground: var(--warm-white);
+  --background: var(--ink);
+  --foreground: var(--warm-white);
+  --card: #2a2520;
+  --card-foreground: var(--warm-white);
+  --popover: var(--ink);
+  --popover-foreground: var(--warm-white);
+  --secondary: #3a3530;
+  --secondary-foreground: var(--warm-white);
+  --muted: var(--grey);
+  --muted-foreground: var(--grey-light);
+  --accent: var(--copper);
+  --accent-foreground: var(--warm-white);
+  --destructive: #ef4444;
+  --destructive-foreground: var(--warm-white);
+  --border: var(--parchment);
+  --input: #2a2520;
+  --ring: var(--copper);
+  --chart-1: var(--copper);
+  --chart-2: var(--copper-mid);
+  --chart-3: var(--copper);
+  --chart-4: var(--copper);
+  --chart-5: var(--copper);
+  --sidebar: #2a2520;
+  --sidebar-foreground: var(--warm-white);
+  --sidebar-accent: var(--copper);
+  --sidebar-accent-foreground: var(--warm-white);
+  --sidebar-border: var(--parchment);
+  --sidebar-ring: var(--copper);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+
+  /* Mix-O Typography System */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 200;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    @apply text-5xl md:text-6xl leading-tight;
+  }
+
+  h2 {
+    @apply text-4xl md:text-5xl leading-tight;
+  }
+
+  h3 {
+    @apply text-3xl md:text-4xl leading-tight;
+  }
+
+  p, body {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    @apply leading-relaxed;
+  }
+
+  /* Section labels - Outfit 400, uppercase, 10px, letter-spacing 0.42em */
+  .section-label {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    @apply text-xs uppercase tracking-widest;
+    color: var(--grey);
+  }
+}
+
+@layer components {
+  /**
+   * Custom container utility that centers content and adds responsive padding.
+   * Mix-O: max-width 880px, centered
+   */
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    max-width: 880px;
+  }
+
+  .flex {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+
+  /* Mix-O Button Styles - flat corners, copper primary */
+  .btn-primary {
+    background-color: var(--copper);
+    color: var(--warm-white);
+    @apply px-6 py-3 font-light transition-colors;
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--copper-mid);
+  }
+
+  .btn-secondary {
+    border: 1px solid var(--copper);
+    color: var(--copper);
+    @apply px-6 py-3 font-light transition-colors;
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--sand);
+  }
+
+  /* Thin copper accent line */
+  .copper-divider {
+    @apply border-t;
+    border-color: var(--copper);
+  }
+
+  /* Section padding: 96px top and bottom */
+  .section-padding {
+    @apply py-24 md:py-32;
+  }
+}
+
+/* Tailwind utilities for fonts */
+@layer utilities {
+  .font-outfit {
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .font-dm-sans {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .font-extralight {
+    font-weight: 200;
+  }
+
+  .font-light {
+    font-weight: 300;
+  }
+
+  .font-normal {
+    font-weight: 400;
+  }
+
+  .tracking-widest {
+    letter-spacing: 0.42em;
+  }
+}
