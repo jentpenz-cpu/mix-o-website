@@ -61,13 +61,13 @@ export default function ThreeSeatsSection({ onOrderClick, onPourClick, onPartner
               <p className="font-dm-sans font-light text-sm leading-relaxed mb-8" style={{ color: 'var(--ink-light, rgba(26,23,20,0.7))' }}>
                 {seat.description}
               </p>
-              <a
-                href="mailto:jen@mix-o.com"
+              <button
+                onClick={seat.onClick}
                 className="font-dm-sans font-light text-sm underline transition-opacity hover:opacity-70"
                 style={{ color: 'var(--copper)' }}
               >
-                jen@mix-o.com
-              </a>
+                {seat.cta}
+              </button>
             </div>
           ))}
         </div>
