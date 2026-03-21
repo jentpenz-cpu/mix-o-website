@@ -25,17 +25,18 @@ import ThreeSeatsSection from "@/components/ThreeSeatsSection";
 import TastingNotesSection from "@/components/TastingNotesSection";
 import Footer from "@/components/Footer";
 import OrderFormDialog from "@/components/OrderFormDialog";
+import PourWithUsDialog from "@/components/PourWithUsDialog";
+import PartnerFormDialog from "@/components/PartnerFormDialog";
 
 export default function Home() {
   const [isOrderFormOpen, setIsOrderFormOpen] = useState(false);
+  const [isPourFormOpen, setIsPourFormOpen] = useState(false);
+  const [isPartnerFormOpen, setIsPartnerFormOpen] = useState(false);
 
-  const handleOrderClick = () => {
-    setIsOrderFormOpen(true);
-  };
-
-  const handleCloseForm = () => {
-    setIsOrderFormOpen(false);
-  };
+  const handleOrderClick = () => { setIsOrderFormOpen(true); };
+  const handleCloseForm = () => { setIsOrderFormOpen(false); };
+  const handlePourClick = () => { setIsPourFormOpen(true); };
+  const handlePartnerClick = () => { setIsPartnerFormOpen(true); };
 
   return (
     <div className="min-h-screen bg-warm-white">
@@ -47,10 +48,7 @@ export default function Home() {
         {/* Hero Section */}
         <HeroSection
           onOrderClick={handleOrderClick}
-          onPourClick={() => {
-            // Pour with Us action
-            console.log("Pour with Us clicked");
-          }}
+          onPourClick={handlePourClick}
         />
 
         {/* The Problem Section */}
@@ -68,14 +66,8 @@ export default function Home() {
         {/* Three Seats Section */}
         <ThreeSeatsSection
           onOrderClick={handleOrderClick}
-          onPourClick={() => {
-            // Pour with Us action
-            console.log("Pour with Us clicked");
-          }}
-          onPartnerClick={() => {
-            // Partner with Mix-O action
-            console.log("Partner with Mix-O clicked");
-          }}
+          onPourClick={handlePourClick}
+          onPartnerClick={handlePartnerClick}
         />
 
         {/* Tasting Notes Section */}
@@ -87,6 +79,10 @@ export default function Home() {
 
       {/* Order Form Dialog */}
       <OrderFormDialog isOpen={isOrderFormOpen} onClose={handleCloseForm} />
+      {/* Pour with Us Dialog */}
+      <PourWithUsDialog isOpen={isPourFormOpen} onClose={() => setIsPourFormOpen(false)} />
+      {/* Partner with Mix-O Dialog */}
+      <PartnerFormDialog isOpen={isPartnerFormOpen} onClose={() => setIsPartnerFormOpen(false)} />
     </div>
   );
 }
