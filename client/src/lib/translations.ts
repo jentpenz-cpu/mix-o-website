@@ -170,7 +170,7 @@ export const translations = {
       step3Title: "執行",
       step3Desc: "我們執行它。我們整合工具、管理夥伴、保持方法清晰。您專注於洞察。",
       step4Title: "嵌入",
-      step4Desc: "您不只是獲得答案。您獲得一個可以自己運行的系統。一個能力。一個方法。一個隨著時間推移而複利的東西。",
+      step4Desc: "您不只是獲得答案。您獲得一個可以自己運行的系統。一個能力。一個方法。一個會隨時間累積、持續增值的資產。",
     },
     // The Menu
     menu: {
@@ -178,15 +178,15 @@ export const translations = {
       title: "我們為您調配什麼。",
       description: "每個解決方案都是圍繞真實的品牌問題打造的。",
       solution1Title: "完整組合 — 提問。了解。行動。",
-      solution1Desc: "大多數品牌有問題。但很少有系統能夠反覆、快速地回答——無需每次都從頭開始。提問。了解。行動。是一個完全整合的洞察系統，將調查設計、AI 驅動的分析和互動儀表板連接成一個可重複的工作流程。",
-      solution1Benefits: "開箱即用的研究系統\n定量迭代研究\n開放式問卷自動轉化為主題\n互動儀表板\n不斷累積的學習",
+      solution1Desc: "大多數品牌有問題，但很少有系統能夠反覆、快速地給出答案——不用每次都從頭來過。提問。了解。行動。是一套完整的洞察系統，把問卷設計、AI 分析和互動儀表板整合成一個可重複使用的工作流程。",
+      solution1Benefits: "可立即啟動的研究系統\n定量迭代研究\n開放式問卷自動轉化為主題\n互動儀表板\n不斷累積的學習",
       solution1Powered: "由以下提供支持：SurveyCake + Caplena",
       solution2Title: "聲音轉洞察",
-      solution2Desc: "定性研究是您最豐富的消費者真相來源。但也是最難規模化的。聲音轉洞察將您的定性訪談轉化為結構化、可分析的洞察——使用 AI。不是摘要——而是真正的分析，基於營銷框架和消費者心理學。",
+      solution2Desc: "質性研究是最真實的消費者洞察來源，但也最難規模化。聲音轉洞察用 AI 把你的訪談逐字稿，轉化為有結構、可直接應用的分析結果——不是摘要，而是真正的分析，根植於行銷框架和消費者心理學。",
       solution2Benefits: "任何項目規模的 AI 分析\n數小時內生成客戶就緒的報告\n多語言支持\n140+ 營銷框架",
       solution2Powered: "由以下提供支持：True Stories",
-      solution3Title: "數字孿生",
-      solution3Desc: "您有現有研究。但每個新問題仍意味著新的研究。數字孿生是您消費者的合成模型——由您現有的數據構建——您可以查詢和測試，無需每次都進行新的調查。",
+      solution3Title: "數位分身",
+      solution3Desc: "您已有研究資產。但每個新問題還是要重新做一次調查。數位分身是根據您現有數據建立的消費者模擬模型——可以直接查詢、測試想法，不需要每次重新下場。",
       solution3Benefits: "從現有資產創建合成消費者受眾\n無需新的實地調查即可測試想法\n互動式——提出問題，獲得回應",
       solution3Powered: "由以下提供支持：Panoplai",
       solution4Title: "品牌智能",
@@ -219,7 +219,7 @@ export const translations = {
     // Tasting Notes
     tastingNotes: {
       label: "特調筆記",
-      title: "關於 AI、洞察和以意圖領導的觀察——來自在談判桌兩側都花過時間的人。",
+      title: "關於 AI、洞察，以及有意識地做決策——來自在甲乙方都操過盤的人。",
       description: "Jen 關於策略、AI 和如何將研究轉化為真實品牌行動的寫作。",
       seeAllNotes: "查看所有筆記 →",
     },
@@ -227,7 +227,7 @@ export const translations = {
     footer: {
       orderARound: "點一輪",
       pourWithUs: "與我們合作",
-      partnerWithMixO: "與 Mix-O 合作",
+      partnerWithMixO: "成為合作夥伴",
       hello: "hello@mix-o.com",
       copyright: "© 2025 Mix-O. 版權所有。",
     },
