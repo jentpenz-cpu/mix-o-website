@@ -14,7 +14,6 @@ import { translations } from "@/lib/translations";
 const partners = [
   { name: "SurveyCake", logo: "SC" },
   { name: "Caplena", logo: "CA" },
-  { name: "Panoplai", logo: "PA" },
   { name: "Timelaps", logo: "TL" },
   { name: "True Stories", logo: "TS" },
 ];
