@@ -35,14 +35,6 @@ export default function Shelf() {
       website: "caplena.com",
     },
     {
-      name: "Panoplai",
-      description:
-        language === 'zh'
-          ? "消費者洞察的數字孿生平台。將您現有的研究和數據轉化為活的、可查詢的消費者模型。被 HubSpot、Alphabet 和 Diageo 使用。"
-          : "The digital twin platform for consumer insight. Turn your existing research and data into a living, queryable model of your consumer. Used by HubSpot, Alphabet, and Diageo.",
-      website: "panoplai.com",
-    },
-    {
       name: "Timelaps",
       description:
         language === 'zh'
