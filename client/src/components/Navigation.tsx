@@ -45,6 +45,7 @@ export default function Navigation({ onOrderClick }: NavigationProps) {
         { label: t.nav.theBartenders, href: "/bartenders" },
       ]
     },
+    { label: t.nav.workshops, href: "/workshops" },
     { label: t.nav.tastingNotes, href: "/#tasting-notes" },
   ];
 

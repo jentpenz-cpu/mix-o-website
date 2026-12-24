@@ -55,7 +55,7 @@ export default function Footer({ onOrderClick }: FooterProps) {
         {/* Contact Info */}
         <div className="border-t pt-8" style={{ borderColor: 'rgba(250, 248, 244, 0.2)' }}>
           <p className="font-dm-sans font-light text-sm" style={{ color: 'rgba(250, 248, 244, 0.8)' }}>
-            mix-o.com · {t.footer.hello} · Jennifer Liu {language === 'en' ? '— Strategic Bartender' : '— 策略特調師'} · {t.footer.copyright}
+            mix-o.com · <a href="/workshops" style={{ color: 'inherit', textDecoration: 'underline' }}>{t.nav.workshops}</a> · {t.footer.hello} · Jennifer Liu {language === 'en' ? '— Strategic Bartender' : '— 策略特調師'} · {t.footer.copyright}
           </p>
         </div>
       </div>

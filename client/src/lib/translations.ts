@@ -8,6 +8,7 @@ export const translations = {
       theShelf: "The Shelf",
       theBartenders: "The Bartenders",
       tastingNotes: "Tasting Notes",
+      workshops: "Workshops",
       orderARound: "Order a Round",
       behindTheBarDropdown: "Behind the Bar",
     },
@@ -99,7 +100,7 @@ export const translations = {
       pourWithUs: "Pour with Us",
       partnerWithMixO: "Partner with Mix-O",
       hello: "hello@mix-o.com",
-      copyright: "© 2025 Mix-O. All rights reserved.",
+      copyright: "© 2026 Mix-O. All rights reserved.",
     },
     // Form
     form: {
@@ -138,6 +139,7 @@ export const translations = {
       theShelf: "工具架",
       theBartenders: "特調師團隊",
       tastingNotes: "特調筆記",
+      workshops: "工作坊",
       orderARound: "點一輪",
       behindTheBarDropdown: "吧台陣容",
     },
@@ -229,7 +231,7 @@ export const translations = {
       pourWithUs: "與我們合作",
       partnerWithMixO: "成為合作夥伴",
       hello: "hello@mix-o.com",
-      copyright: "© 2025 Mix-O. 版權所有。",
+      copyright: "© 2026 Mix-O. 版權所有。",
     },
     // Form
     form: {
